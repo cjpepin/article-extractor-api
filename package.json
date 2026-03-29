@@ -1,0 +1,30 @@
+{
+  "name": "article-extractor-api",
+  "version": "1.0.0",
+  "description": "Express API for extracting article content, metadata, and summaries from webpages.",
+  "main": "src/server.js",
+  "type": "commonjs",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "check": "node --check src/server.js"
+  },
+  "dependencies": {
+    "@mozilla/readability": "^0.5.0",
+    "axios": "^1.8.4",
+    "cheerio": "1.0.0",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "express-rate-limit": "^7.5.0",
+    "jsdom": "^26.0.0",
+    "node-cache": "^5.1.2",
+    "node-html-parser": "^7.0.1",
+    "openai": "^4.86.1",
+    "turndown": "^7.2.0",
+    "winston": "^3.17.0",
+    "zod": "^3.24.2"
+  }
+}
